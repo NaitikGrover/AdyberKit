@@ -74,4 +74,4 @@ Copy `.env.example` to `.env` to customize the Partner form endpoint (`VITE_FORM
 
 ---
 
-Managed by **Naitik Grover**
+Managed by <a href = "https://www.github.com/NaitikGrover">Naitik Grover</a>
