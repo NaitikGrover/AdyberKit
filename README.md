@@ -11,7 +11,7 @@
   <p>
     <img src="https://img.shields.io/badge/release-v1.0.0-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="Release v1.0.0" />
     <img src="https://img.shields.io/badge/tools-561_local-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="561 Local Tools" />
-    <img src="https://img.shields.io/badge/license-Source--Available-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="Source-Available License" />
+    <img src="https://img.shields.io/badge/license-MIT-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="MIT License" />
     <img src="https://img.shields.io/badge/privacy-zero_uploads-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="Zero Uploads" />
   </p>
 
