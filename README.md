@@ -1,18 +1,34 @@
-# AdyberKit
+<div align="center">
+  <img src="./public/favicon.svg" alt="AdyberKit Logo" width="84" height="84" />
 
-![561 Local Tools](https://img.shields.io/badge/Tools-561%20Local%20Utilities-e6c665?style=for-the-badge)
-![Zero Uploads](https://img.shields.io/badge/Privacy-Zero%20Server%20Uploads-86efac?style=for-the-badge)
-![React 19](https://img.shields.io/badge/React-19-60a5fa?style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-Strict-a78bfa?style=for-the-badge)
-![Vite](https://img.shields.io/badge/Vite-8-f472b6?style=for-the-badge)
+  <h1>AdyberKit</h1>
 
-**AdyberKit** is an open-source, privacy-first suite of **561 browser utilities** across **12 categories**. Every file, image, PDF, dataset, and key is processed directly inside your browser using native Web APIs, HTML5 Canvas, Web Audio, Web Crypto, and `pdf-lib` — nothing leaves your device.
+  <p>
+    <strong>561 privacy-first utilities right in your browser.</strong><br />
+    Processed locally on your device with zero server uploads, no accounts, and no tracking.
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/release-v1.0.0-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="Release v1.0.0" />
+    <img src="https://img.shields.io/badge/tools-561_local-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="561 Local Tools" />
+    <img src="https://img.shields.io/badge/privacy-zero_uploads-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="Zero Uploads" />
+    <img src="https://img.shields.io/badge/stack-React_19_%2B_Vite-ffffff?style=flat-square&labelColor=18181b&color=f4f4f5" alt="React 19 + Vite" />
+  </p>
+
+  <p>
+    <a href="#features">Features</a> &nbsp;·&nbsp;
+    <a href="#categories">Categories</a> &nbsp;·&nbsp;
+    <a href="#getting-started">Getting Started</a> &nbsp;·&nbsp;
+    <a href="#author">Author</a> &nbsp;·&nbsp;
+    <a href="https://github.com/NaitikGrover/AdyberKit/issues">Report a bug</a>
+  </p>
+</div>
 
 ---
 
 ## Features
 
-- **100% Client-Side Processing**: Zero server uploads, no accounts, and no tracking.
+- **100% Client-Side Processing**: Every file, image, PDF, dataset, and key is processed directly inside your browser using native Web APIs, HTML5 Canvas, Web Audio, Web Crypto, and `pdf-lib`.
 - **Universal Drop (`Drop anything`)**: Drag and drop or paste (`Ctrl+V`) images, PDFs, JSON, CSV, Markdown, SVG, ZIP, audio, or video to auto-open the right tool.
 - **Command Palette (`Ctrl+K`)**: Instant keyboard-navigable search across all 561 tools and 12 categories.
 - **Sharp Neo-Brutalist Dark UI**: Matte dark workspace with `0px` crisp corners, color-coded category badges, and an optional Light mode toggle.
@@ -53,6 +69,7 @@ npm run build
 ```
 
 ### Environment Variables (Optional)
+
 Copy `.env.example` to `.env` to customize the Partner form endpoint (`VITE_FORMSUBMIT_EMAIL` or `VITE_PARTNER_WEBHOOK_URL`).
 
 ---
