@@ -74,10 +74,4 @@ Copy `.env.example` to `.env` to customize the Partner form endpoint (`VITE_FORM
 
 ---
 
-## Author
-
-Made by **Naitik Grover**
-
-- GitHub: [@NaitikGrover](https://github.com/NaitikGrover) · [AdyberKit Repo](https://github.com/NaitikGrover/AdyberKit)
-- X: [@NaitikGrover](https://x.com/NaitikGrover)
-- Instagram: [@codenaitik](https://instagram.com/codenaitik)
+Managed by **Naitik Grover**
